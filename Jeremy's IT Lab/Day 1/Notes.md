@@ -6,11 +6,10 @@ A client is a device that accesses a service made available by a server
 
 A server is a device that provides functions or services for clients
 
-(Remember to include examples of router and switches)
 
 
 Catalyst 9200 and catalyst 3650
-![Catalyst 9200](../Images/Catalyst_9200.png)
+![Catalyst 9200](../../Images/Catalyst_9200.png)
 
 Switches : have many network interfaces/ports for end hosts to connect to 
 : provide connectivity to hosts within the same LAN (Local Area Network)
