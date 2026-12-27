@@ -10,7 +10,7 @@ A server is a device that provides functions or services for clients
 
 
 Catalyst 9200 and catalyst 3650
-![alt text](<D:\SYZ\Github\Personal Projects\CCNA\Images\Catalyst_9200.png>)
+![Catalyst 9200](./Images/Catalyst_9200.png)
 Switches : have many network interfaces/ports for end hosts to connect to 
 : provide connectivity to hosts within the same LAN (Local Area Network)
 : do not provide connectivity between LANs/ over the Internet
